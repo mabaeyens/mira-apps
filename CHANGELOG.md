@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.4.1
+
+Mira Desktop, rebuilt and notarized as a direct download. It is the 0.4.0 Mac app plus the small shared-code changes made since, so the Mac side has no new feature. The iPhone and iPad demo mode in this version does not apply to the Mac.
+
+Mira Desktop needs the Mira server. Install the Mira menu-bar app (v0.1.3 or later, https://github.com/mabaeyens/mira-menubar/releases) and, in its setup window, choose **Try a Small Model First (2.3 GB)** to be chatting in minutes. Desktop looks for the server at 127.0.0.1:8000 and shows a "Server not found" screen with Retry until it is up.
+
 ## v0.4.0
 
 **New**
